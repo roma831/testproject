@@ -45,7 +45,7 @@ title_label.place(x=0, y=20, relwidth=1)
 
 hex_label = tk.Label(
     window,
-    text="Введите HEX-число (5 знаков):",
+    text="Введите 5-значное число:",
     font=("Verdana", 11),
     fg="white",
     bg="#1b1b2f"

@@ -10,8 +10,7 @@ elements = dom.getElementsByTagName('Valute')
 currencies = []
 
 for node in elements: #перебор всех валют
-    nominal = None
-    name = None
+
     for child in node.childNodes: #перебор информации о валюте
         if child.nodeType == 1: #работа с элементом
             if child.tagName == 'Nominal':
